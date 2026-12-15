@@ -34,10 +34,6 @@ Hi, I'm **Varun Bhatia** — a **Full Stack Developer** who designs, builds, and
 
 ---
 
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.vercel.app/api?username=ait-varun&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-
 ![](https://github-readme-streak-stats.herokuapp.com/?user=ait-varun&theme=dark&hide_border=false)
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ait-varun&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
