@@ -40,6 +40,3 @@ Hi, I'm **Varun Bhatia** — a **Full Stack Developer** who designs, builds, and
 
 ---
 
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=ait-varun&theme=onedark&no-frame=false&no-bg=true&margin-w=4)
